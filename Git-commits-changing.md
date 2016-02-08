@@ -1,6 +1,6 @@
 ```
 it filter-branch --commit-filter '
-        if [ "$GIT_AUTHOR_NAME" = "<author name>" ];`
+        if [ "$GIT_AUTHOR_NAME" = "<author old name>" ];`
         then`
                 GIT_AUTHOR_NAME="<author name>";
                 GIT_AUTHOR_EMAIL="<author email>";
